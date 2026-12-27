@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (C) 2023 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<resources>
+    <string name="app_name">Письма</string>
+    <string name="navigation_drawer">Боковая панель навигации</string>
+    <string name="navigation_rail">Панель навигации</string>
+    <string name="navigation_bottom">Нижняя навигация</string>
+    <string name="navigation_back">Назад</string>
+    <string name="details_screen">Экран письма</string>
+    <string name="tab_inbox">Входящие</string>
+    <string name="tab_sent">Отправленные</string>
+    <string name="tab_drafts">Черновики</string>
+    <string name="tab_spam">Спам</string>
+    <string name="logo">Логотип</string>
+
+    <string name="profile">Профиль</string>
+    <string name="reply">Ответить</string>
+    <string name="reply_all">Ответить всем</string>
+    <string name="continue_composing">Продолжить написание</string>
+    <string name="delete">Удалить</string>
+    <string name="move_to_inbox">Вернуть во входящие</string>
+
+    <string name="account_4_first_name">Трейси</string>
+    <string name="account_4_last_name">Альварес</string>
+    <string name="account_4_email">tracealvie@altostrat.com</string>
+
+    <string name="account_5_first_name">Эллисон</string>
+    <string name="account_5_last_name">Трабукко</string>
+    <string name="account_5_email">atrabucco222@altostrat.com</string>
+
+    <string name="account_6_first_name">Эли</string>
+    <string name="account_6_last_name">Коннорс</string>
+    <string name="account_6_email">aliconnors@altostrat.com</string>
+
+    <string name="account_7_first_name">Альберто</string>
+    <string name="account_7_last_name">Уильямс</string>
+    <string name="account_7_email">albertowilliams124@altostrat.com</string>
+
+    <string name="account_8_first_name">Ким</string>
+    <string name="account_8_last_name">Ален</string>
+    <string name="account_8_email">alen13@altostrat.com</string>
+
+    <string name="account_9_first_name">Google</string>
+    <string name="account_9_last_name">Экспресс</string>
+    <string name="account_9_email">express@altostrat.com</string>
+
+    <string name="account_10_first_name">Сандра</string>
+    <string name="account_10_last_name">Адамс</string>
+    <string name="account_10_email">sandraadams@altostrat.com</string>
+
+    <string name="account_11_first_name">Тревор</string>
+    <string name="account_11_last_name">Хансен</string>
+    <string name="account_11_email">trevorhandsen@altostrat.com</string>
+
+    <string name="account_12_first_name">Шон</string>
+    <string name="account_12_last_name">Холт</string>
+    <string name="account_12_email">sholt@altostrat.com</string>
+
+    <string name="account_13_first_name">Фрэнк</string>
+    <string name="account_13_last_name">Хокинс</string>
+    <string name="account_13_email">fhawkank@altostrat.com</string>
+
+    <string name="email_0_subject">Посылка отправлена!</string>
+    <string name="email_0_body">Маска для лица с огурцом отправлена.\n\nОжидайте посылку с этого четверга до следующего вторника. Если по какой-то причине вы не получите её до конца следующей недели, свяжитесь с нами, чтобы уточнить детали доставки.\n\nКак всегда, спасибо за покупку! Надеемся, вам понравится наша особая маска с огурцом!</string>
+    <string name="email_0_time">20 минут назад</string>
+
+    <string name="email_1_subject">Бранч в эти выходные?</string>
+    <string name="email_1_body">Я буду в вашем районе по делам и надеялся встретиться с вами за кофе в эту субботу. Если у вас нет планов, буду очень рад увидеться! Кажется, мы не виделись целую вечность.\n\nЕсли нам удастся собраться, напомните мне рассказать о Ким. Она заходила к нам, чтобы повидаться с детьми, и рассказала мне о своей поездке в Мексику.\n\nДо скорой встречи,\nЭли</string>
+    <string name="email_1_time">40 минут назад</string>
+
+    <string name="email_2_subject">Привет из Парижа</string>
+    <string name="email_2_body">Несколько удачных снимков из моей поездки…</string>
+    <string name="email_2_time">1 час назад</string>
+
+    <string name="email_3_subject">Встреча выпускников?</string>
+    <string name="email_3_body">Привет, друзья!\n\nВ воскресенье вечером я зашла в продуктовый магазин и встретила Джин Уильямс! После двадцати лет я её почти не узнала.\n\nОказалось, она входит в оргкомитет встречи выпускников этой осенью. Не знаю, планируете ли вы поехать, но ей точно пригодится наша помощь в поиске одноклассников.\n\nЕсли сможете прийти, в следующую субботу мы встретимся у неё и будем обзванивать одноклассников. Надеемся, что сможем найти всех!..</string>
+    <string name="email_3_time">2 часа назад</string>
+
+    <string name="email_4_subject">Поездка в Бразилию</string>
+    <string name="email_4_body">Думаю, нам стоит обсудить подробности предстоящего отпуска.\n\nЯ немного поискала и нашла несколько мест на севере Бразилии, которые, на мой взгляд, стоит увидеть. Во-первых, именно там одни из самых стабильных ветров на планете. Я бы с удовольствием провела пару дней на океане за кайтсёрфингом, если мы будем рядом с Тайбой. Говорят, там очень красиво, и если ты не против, я бы с радостью поехала. В остальном я пока не изучала места по нашему маршруту: думаю, ночлег и занятия мы найдём по дороге. Но ты любишь всё планировать заранее, поэтому, если у тебя есть идеи, давай запишем их!\n\nМожет быть, созвонимся сегодня чуть позже, если у тебя найдётся минутка?</string>
+    <string name="email_4_time">2 часа назад</string>
+
+    <string name="email_5_subject">Изменения в вашем маршруте</string>
+    <string name="email_5_body" />
+    <string name="email_5_time">2 часа назад</string>
+
+    <string name="email_6_subject">Рецепт, который стоит попробовать</string>
+    <string name="email_6_body">Малиновый пирог: давай испечём его сегодня вечером! Начинка готовится очень быстро.</string>
+    <string name="email_6_time">2 часа назад</string>
+
+    <string name="email_7_subject">Доставлено</string>
+    <string name="email_7_body">Ваша обувь уже ждёт вас дома!</string>
+    <string name="email_7_time">2 часа назад</string>
+
+    <string name="email_8_subject">Обновление Google Play уже доступно!</string>
+    <string name="email_8_body">Ваше обновление 0.1.1 опубликовано в Play Store, и альфа-тестировщики уже могут его проверить.\n\nАльфа-тестировщики получат уведомление автоматически. Если вы предпочитаете отправить им ссылку напрямую, откройте Google Play Console и следуйте инструкции по получению ссылки для открытого альфа-тестирования.</string>
+    <string name="email_8_time">3 часа назад</string>
+
+    <string name="email_9_subject">(Без темы)</string>
+    <string name="email_9_body">Привет!\n\nХотел написать и узнать, что ты думаешь о…</string>
+    <string name="email_9_time">3 часа назад</string>
+
+    <string name="email_10_subject">Попробуйте бесплатный аккаунт TrailGo</string>
+    <string name="email_10_body">Ищете лучшие пешие маршруты в вашей местности? TrailGo поможет выйти на природу быстрее, чем вы успеете собрать бутерброды.\n\nОпытный ли вы турист или просто хотите провести день на свежем воздухе — найдётся маршрут, который вам подойдёт.</string>
+    <string name="email_10_time">3 часа назад</string>
+
+    <string name="email_11_subject">Бесплатные деньги</string>
+    <string name="email_11_body">Вы были выбраны победителем нашей последней лотереи! Чтобы получить приз, перейдите по ссылке.</string>
+    <string name="email_11_time">3 часа назад</string>
+</resources>

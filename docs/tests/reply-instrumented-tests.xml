@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="5" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-27T08:09:17" hostname="localhost">
+  <testsuite name="com.example.reply.test.ReplyAppStateRestorationTest" tests="2" failures="0" errors="0" skipped="0" time="5.038" timestamp="2026-12-27T08:09:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="compactDevice_selectedEmailEmailRetained_afterConfigChange" classname="com.example.reply.test.ReplyAppStateRestorationTest" time="3.175" />
+    <testcase name="expandedDevice_selectedEmailEmailRetained_afterConfigChange" classname="com.example.reply.test.ReplyAppStateRestorationTest" time="1.863" />
+  </testsuite>
+  <testsuite name="com.example.reply.test.ReplyAppTest" tests="3" failures="0" errors="0" skipped="0" time="2.321" timestamp="2026-12-27T08:09:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="compactDevice_verifyUsingBottomNavigation" classname="com.example.reply.test.ReplyAppTest" time="0.854" />
+    <testcase name="expandedDevice_verifyUsingNavigationDrawer" classname="com.example.reply.test.ReplyAppTest" time="0.529" />
+    <testcase name="mediumDevice_verifyUsingNavigationRail" classname="com.example.reply.test.ReplyAppTest" time="0.938" />
+  </testsuite>
+</testsuites>

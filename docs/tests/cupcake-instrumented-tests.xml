@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="14" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-27T07:56:07" hostname="localhost">
+  <testsuite name="com.example.cupcake.test.CupcakeOrderScreenTest" tests="4" failures="0" errors="0" skipped="0" time="4.196" timestamp="2026-12-27T07:56:07" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="selectOptionScreen_verifyContent" classname="com.example.cupcake.test.CupcakeOrderScreenTest" time="1.909" />
+    <testcase name="summaryScreen_verifyContentDisplay" classname="com.example.cupcake.test.CupcakeOrderScreenTest" time="0.538" />
+    <testcase name="startOrderScreen_verifyContent" classname="com.example.cupcake.test.CupcakeOrderScreenTest" time="0.526" />
+    <testcase name="selectOptionScreen_optionSelected_NextButtonEnabled" classname="com.example.cupcake.test.CupcakeOrderScreenTest" time="1.223" />
+  </testsuite>
+  <testsuite name="com.example.cupcake.test.CupcakeScreenNavigationTest" tests="10" failures="0" errors="0" skipped="0" time="9.693" timestamp="2026-12-27T07:56:07" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="cupcakeNavHost_clickCancelOnFlavorScreen_navigatesToStartOrderScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="1.447" />
+    <testcase name="cupcakeNavHost_verifyBackNavigationNotShownOnStartOrderScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="0.796" />
+    <testcase name="cupcakeNavHost_clickCancelOnSummaryScreen_navigatesToStartOrderScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="1.474" />
+    <testcase name="cupcakeNavHost_clickBackOnFlavorScreen_navigatesToStartOrderScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="0.904" />
+    <testcase name="cupcakeNavHost_clickOneCupcake_navigatesToSelectFlavorScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="0.695" />
+    <testcase name="cupcakeNavHost_clickBackOnPickupScreen_navigatesToFlavorScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="0.877" />
+    <testcase name="cupcakeNavHost_verifyStartDestination" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="0.424" />
+    <testcase name="cupcakeNavHost_clickNextOnPickupScreen_navigatesToSummaryScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="1.124" />
+    <testcase name="cupcakeNavHost_clickCancelOnPickupScreen_navigatesToStartOrderScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="1.011" />
+    <testcase name="cupcakeNavHost_clickNextOnFlavorScreen_navigatesToPickupScreen" classname="com.example.cupcake.test.CupcakeScreenNavigationTest" time="0.941" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мой город</string>
+    <string name="app_subtitle">Гид по интересным местам</string>
+    <string name="back_button">Назад</string>
+    <string name="details_title">О месте</string>
+    <string name="open_details">Открыть подробности</string>
+    <string name="place_photo_description">Фотография: %1$s</string>
+    <string name="rating_format">%1$.1f</string>
+    <string name="address_label">Адрес</string>
+    <string name="about_place">Почему стоит зайти</string>
+    <string name="empty_details">Выберите место из списка, чтобы узнать подробнее</string>
+    <string name="guide_summary">17 мест · 5 категорий</string>
+
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_coffee">Кофейни</string>
+    <string name="category_cinemas">Кинотеатры</string>
+    <string name="category_shopping">Торговые центры</string>
+    <string name="nav_restaurants">Рестораны</string>
+    <string name="nav_parks">Парки</string>
+    <string name="nav_coffee">Кофейни</string>
+    <string name="nav_cinemas">Кино</string>
+    <string name="nav_shopping">ТЦ</string>
+    <string name="tagline_restaurants">Вкусные места для обеда и ужина</string>
+    <string name="tagline_parks">Зелёные уголки для прогулок и отдыха</string>
+    <string name="tagline_coffee">Кофе, десерты и уютная атмосфера</string>
+    <string name="tagline_cinemas">Большое кино и камерные показы</string>
+    <string name="tagline_shopping">Магазины, развлечения и встречи</string>
+
+    <string name="place_bereg_name">Берег</string>
+    <string name="place_bereg_summary">Сезонная кухня из локальных продуктов, панорамные окна и открытая веранда с видом на реку.</string>
+    <string name="place_bereg_address">Набережная, 12</string>
+    <string name="place_taiga_name">Таёжная кухня</string>
+    <string name="place_taiga_summary">Сибирские рецепты в современной подаче: дичь, лесные грибы, кедровые орехи и таёжные ягоды. Попробуйте наваристый борщ.</string>
+    <string name="place_taiga_address">ул. Кедровая, 7</string>
+    <string name="place_pasta_name">Паста и вино</string>
+    <string name="place_pasta_summary">Домашняя паста, запечённая лазанья и небольшая винная карта для неспешного ужина.</string>
+    <string name="place_pasta_address">ул. Театральная, 21</string>
+    <string name="place_east_name">Восточный квартал</string>
+    <string name="place_east_summary">Рамен, гёдза и другие азиатские блюда на открытой кухне. Попробуйте острый рамен с говядиной.</string>
+    <string name="place_east_address">пр. Мира, 48</string>
+
+    <string name="place_bor_name">Сосновый бор</string>
+    <string name="place_bor_summary">Большой хвойный парк с экотропами, смотровой площадкой и тихими маршрутами для прогулок.</string>
+    <string name="place_bor_address">ул. Лесная, 1</string>
+    <string name="place_autumn_park_name">Осенний парк</string>
+    <string name="place_autumn_park_summary">Уютные аллеи, клёны и липы, детские площадки и скамейки для отдыха в любое время года.</string>
+    <string name="place_autumn_park_address">ул. Парковая, 14</string>
+    <string name="place_botanical_name">Ботанический сад</string>
+    <string name="place_botanical_summary">Коллекция деревьев и кустарников, оранжерея и тенистые аллеи для спокойной прогулки.</string>
+    <string name="place_botanical_address">ул. Садовая, 15</string>
+    <string name="place_sculpture_park_name">Парк скульптур</string>
+    <string name="place_sculpture_park_summary">Современные скульптуры под открытым небом, зелёные газоны и пространство для творческих прогулок.</string>
+    <string name="place_sculpture_park_address">ул. Музейная, 3</string>
+
+    <string name="place_grains_name">Зёрна</string>
+    <string name="place_grains_summary">Кофейня собственной обжарки: эспрессо, фильтр и зерно для домашнего приготовления.</string>
+    <string name="place_grains_address">ул. Центральная, 9</string>
+    <string name="place_steam_name">Пар и пенка</string>
+    <string name="place_steam_summary">Спешелти-кофе, матча и авторские напитки. Попробуйте латте с рисунком и сезонный десерт.</string>
+    <string name="place_steam_address">пр. Мира, 31</string>
+    <string name="place_morning_name">Утренний свет</string>
+    <string name="place_morning_summary">Завтраки весь день, свежие круассаны и кофе для бодрого начала утра.</string>
+    <string name="place_morning_address">ул. Рассветная, 5</string>
+
+    <string name="place_premiere_name">Премьер</string>
+    <string name="place_premiere_summary">Большой зал с новыми премьерами, удобными креслами и качественным звуком.</string>
+    <string name="place_premiere_address">пр. Мира, 101</string>
+    <string name="place_illusion_name">Иллюзион</string>
+    <string name="place_illusion_summary">Камерный кинотеатр с уютным залом, артхаусными показами и обсуждениями после сеансов.</string>
+    <string name="place_illusion_address">ул. Театральная, 3</string>
+    <string name="place_open_screen_name">Открытый экран</string>
+    <string name="place_open_screen_summary">Летний кинотеатр под открытым небом: классика кино, пледы и горячий какао.</string>
+    <string name="place_open_screen_address">Парк искусств, 2</string>
+
+    <string name="place_gallery_name">Галерея</string>
+    <string name="place_gallery_summary">Просторный торговый центр с бутиками, фуд-кортом, зоной отдыха и смотровой террасой.</string>
+    <string name="place_gallery_address">пр. Мира, 60</string>
+    <string name="place_northern_name">Северный</string>
+    <string name="place_northern_summary">Семейный торговый центр: магазины, детская комната, кафе и ледовый каток.</string>
+    <string name="place_northern_address">ул. Северная, 25</string>
+    <string name="place_river_quarter_name">Речной квартал</string>
+    <string name="place_river_quarter_summary">Городской центр покупок и развлечений на набережной: модные марки, кино и рестораны.</string>
+    <string name="place_river_quarter_address">Набережная, 8</string>
+</resources>
